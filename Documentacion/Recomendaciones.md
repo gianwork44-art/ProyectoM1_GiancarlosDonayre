@@ -8,7 +8,7 @@ Las siguientes recomendaciones buscan incrementar la conversión, fomentar la fi
 
 1.  **Fidelización de clientes VIP de la ciudad de NYC**
 
-En el punto 10.3 se identificó que el 10 % superior (477) de los clientes con mayor gasto, concentra el 40.58 % de los ingresos del restaurante. Demostrando que una proporción reducida de clientes tienen una elevada concentración de gasto; Representando un segmento de alto valor comercial para el negocio.
+En el punto 10.3 se identificó que el 10 % superior (477) de los clientes con mayor gasto, concentra el 40.58 % del gasto mensual estimado en restaurantes. Demostrando que una proporción reducida de clientes tienen una elevada concentración de gasto; Representando un segmento de alto valor comercial para el negocio.
 
 **Objetivo:** Incrementar la retención y fidelización de los clientes de alto valor, manteniendo su nivel de consumo.
 
@@ -18,7 +18,7 @@ En el punto 10.3 se identificó que el 10 % superior (477) de los clientes con m
 
 2.  **Conversión de clientes de la ciudad de NYC a membresía premium**
 
-En el punto 10.1 se identificaron 679 clientes sin membresía premium que presentan un comportamiento de consumo por comida superior o igual a la mediana (\$29.46) y frecuencia de visita superior o igual a la mediana (4), siento esto favorable para su potencial conversión.
+En el punto 10.1 se identificaron 679 clientes sin membresía premium que presentan un comportamiento de consumo por comida superior o igual a la mediana (\$29.56) y frecuencia de visita superior o igual a la mediana (4), siento esto favorable para su potencial conversión.
 
 **Objetivo:** Incrementar la tasa de conversión a membresía premium.
 
@@ -48,7 +48,7 @@ En el punto 10.2 se identificaron 480 clientes que cumplen con la edad legal de 
 
 5.  **Coordinación de campañas**
 
-En el punto 10.5 se identificaron 365 clientes que pertenecen a más de un segmento comercial, representando el 37,90 % del total de clientes segmentados.
+En el punto 10.5 se identificaron 365 clientes que pertenecen a más de un segmento comercial, representando el 27,48 % del total de clientes segmentados.
 
 **Objetivo:** Optimizar la comunicación evitando la saturación de mensajes a los clientes.
 

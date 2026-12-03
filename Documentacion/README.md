@@ -18,7 +18,7 @@ Descripción del proyecto. -- InsightReach es una empresa de marketing digital e
 
 ## Herramientas utilizadas
 
-Python, Pandas, NumPy, Matplotlib, Visual Studio Code, Jupyter Notebook, Seaborn, Requests, AST y Yelp API
+Python, Pandas, NumPy, Matplotlib, Visual Studio Code, Jupyter Notebook, Seaborn, Requests, getpass y Yelp API
 
 ## Metodología
 
@@ -40,7 +40,9 @@ Se realizaron los siguientes análisis:
 
 #### Código API:
 
--   Se ejecuto el código prearmado, Obteniendo 20,500 registros de restaurantes.
+-   Se uso getpass para que el usuario ingrese el apikey por pantalla, protegiendo la confidencialidad y evitando la exposicion.
+
+-   Se ejecuto el código prearmado, identificando 20,500 registros de restaurantes.
 
 -   Se extrajo los datos mediante un bucle "while" y la técnica de paginación, obteniendo información de 40 restaurantes por cada solicitud, sumando un total de 240 restaurantes.
 
@@ -100,4 +102,4 @@ Se realizaron los siguientes análisis:
 
 -   Extracción de datos: La extracción mediante la API de Yelp se limitó a 240 restaurantes solicitados, obteniendo 218 restaurantes únicos, limitando la cobertura de la función de recomendación.
 
--   Disponibilidad de información: El 43,02 % de los registros extraídos de Yelp no presentaba información sobre el nivel de precio, limitando la cantidad de establecimientos recomendados.
+-   Disponibilidad de información: El 43,02 % de los registros extraídos de Yelp no presentaba información sobre el nivel de precio, limitando la cantidad de restaurantes recomendados.
